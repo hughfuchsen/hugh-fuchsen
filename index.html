@@ -298,51 +298,35 @@
                 </div>
             </div>
         </div> 
-              
-        <!-- <div class="window" id="window-portfolio-1">
-            <div class="title-bar">
-                <span class="title">motif design</span>
-                <div class="buttons">
-                    <button class="button" onclick="closeWindow('window-portfolio-1')">X</button>
-                </div>
-            </div>
-            <div class="content">
-                <div class="video">
-                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/VQyp83G_suE?si=covciT1tnVMKvcgL" title=":)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>
-                </div>
-            </div>
-        </div> -->
-        
 
-        <div class="window" id="window-singer-songerwriter-music">
+        <div class="window" id="window-songkick">
             <div class="title-bar">
-                <span class="title">singing-songwriting music</span>
+                <span class="title">shows</span> 
                 <div class="buttons">
-                    <button class="button" onclick="closeWindow('window-singer-songerwriter-music')">X</button>
+                    <button class="button" onclick="closeWindow('window-songkick')">X</button>
                 </div>
             </div>
-            <div class="content">
-                <div class="video">
-                    <iframe id="youtube-video-small" src="https://www.youtube-nocookie.com/embed/HYFo11qa2JA?si=1Gw5dK3MGC-JxtNN" title="hugh f" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>
-                </div>
-            </div>
+            <div id="songkick-cover"> </div>
+            <div style="padding: 3%;">
+                <a href="https://www.songkick.com/artists/10413665"
+                class="songkick-widget"
+                data-theme="light"
+                data-track-button="off"
+                data-detect-style="off"
+                data-locale="en"
+                data-other-artists="off"
+                data-share-button="off"
+                data-country-filter="off"
+                data-rsvp="off"
+                data-request-show="off"
+                data-past-events="off"
+                style="display: none; height: 100%; width: 100%;">
+             </a>
+             
+             <script src="https://widget-app.songkick.com/injector/10413665"></script>           
+            </div>    
         </div>
-
-        <div class="window" id="window-film-animation-music">
-            <div class="title-bar" id="title-bar1">
-                <span class="title">♫ for other visual entertainment</span>
-                <div class="buttons">
-                    <!-- <button class="button" onclick="minimizeWindow('window-singer-songerwriter-music')">_</button> -->
-                    <!-- <button class="button" onclick="toggleMaximizeWindow('window-singer-songerwriter-music')">□</button> -->
-                    <button class="button" onclick="closeWindow('window-film-animation-music')">X</button>
-                </div>
-            </div>
-            <div class="content">
-                <div>
-                    <iframe id="youtube-video-small" src="https://www.youtube-nocookie.com/embed/kNg5xXUBsTo?si=lLr4jycOJTK8ZwFW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>                </div>
-            </div>
-
-        </div> 
+              
 
         <div class="window" id="window-game-dev">
             <div class="title-bar">
@@ -392,34 +376,55 @@
                 }
             </script>   
         </div>
-
-        <div class="window" id="window-songkick">
+        
+        <!-- <div class="window" id="window-portfolio-1">
             <div class="title-bar">
-                <span class="title">shows</span> 
+                <span class="title">motif design</span>
                 <div class="buttons">
-                    <button class="button" onclick="closeWindow('window-songkick')">X</button>
+                    <button class="button" onclick="closeWindow('window-portfolio-1')">X</button>
                 </div>
             </div>
-            <div id="songkick-cover"> </div>
-            <div style="padding: 3%;">
-                <a href="https://www.songkick.com/artists/10413665"
-                class="songkick-widget"
-                data-theme="light"
-                data-track-button="off"
-                data-detect-style="off"
-                data-locale="en"
-                data-other-artists="off"
-                data-share-button="off"
-                data-country-filter="off"
-                data-rsvp="off"
-                data-request-show="off"
-                data-past-events="off"
-                style="display: none; height: 100%; width: 100%;">
-             </a>
-             
-             <script src="https://widget-app.songkick.com/injector/10413665"></script>           
-            </div>    
+            <div class="content">
+                <div class="video">
+                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/VQyp83G_suE?si=covciT1tnVMKvcgL" title=":)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>
+                </div>
+            </div>
+        </div> -->
+        
+
+        <div class="window" id="window-singer-songerwriter-music">
+            <div class="title-bar">
+                <span class="title">singing-songwriting music</span>
+                <div class="buttons">
+                    <button class="button" onclick="closeWindow('window-singer-songerwriter-music')">X</button>
+                </div>
+            </div>
+            <div class="content">
+                <div class="video">
+                    <iframe id="youtube-video-small" src="https://www.youtube-nocookie.com/embed/HYFo11qa2JA?si=1Gw5dK3MGC-JxtNN" title="hugh f" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>
+                </div>
+            </div>
         </div>
+
+        <div class="window" id="window-film-animation-music">
+            <div class="title-bar" id="title-bar1">
+                <span class="title">♫ for other visual entertainment</span>
+                <div class="buttons">
+                    <!-- <button class="button" onclick="minimizeWindow('window-singer-songerwriter-music')">_</button> -->
+                    <!-- <button class="button" onclick="toggleMaximizeWindow('window-singer-songerwriter-music')">□</button> -->
+                    <button class="button" onclick="closeWindow('window-film-animation-music')">X</button>
+                </div>
+            </div>
+            <div class="content">
+                <div>
+                    <iframe id="youtube-video-small" src="https://www.youtube-nocookie.com/embed/kNg5xXUBsTo?si=lLr4jycOJTK8ZwFW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="true"></iframe>                </div>
+            </div>
+
+        </div> 
+
+        
+
+       
 
 
 
